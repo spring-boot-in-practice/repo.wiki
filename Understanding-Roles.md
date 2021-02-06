@@ -210,3 +210,6 @@ We've included a dummy admin page that shows the Hello Admin if a user with an a
 You can now start the application from your IDE or using the mvn spring-boot:run command. If you log-in with the admin user and access the http://localhost:8080/index page, you'll find the following page:
 
 ![AdminLandingPage](https://github.com/spring-boot-in-practice/repo/blob/main/ch05/understanding-roles/course-tracker-final/src/main/resources/images/AdminLandingPage.png)
+
+If the user with username user tries to access the HTTP://localhost:8080/admin page, they get the following error:
+![UserAccessesTheAdminPage](https://github.com/spring-boot-in-practice/repo/blob/main/ch05/understanding-roles/course-tracker-final/src/main/resources/images/UserAccessesTheAdminPage.png)
