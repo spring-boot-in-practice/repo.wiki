@@ -112,3 +112,27 @@ On the index page we've included the following changes:
 </body>
 </html>
 ```
+Login Controller changes:
+
+We've included an HTTP GET endpoint for the /admin link. It redirects to the admin page
+
+```java
+package com.manning.sbip.ch05.controller;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.GetMapping;
+
+@Controller
+public class LoginController {
+
+    @GetMapping("/login")
+    public String login() {
+        return "login";
+    }
+
+    @GetMapping("/admin")
+    public String admin() {
+        return "admin";
+    }
+}
+```
