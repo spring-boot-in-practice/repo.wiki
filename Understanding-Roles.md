@@ -6,7 +6,7 @@ You'll use the CourseTracker application to implement roles. In the application,
 
 ## pom.xml changes
 We are using Thymeleaf to manage the UI. Thymeleaf provides additional dependency to manage the security in the application UI. Let us add this dependency:
-`        <dependency>
+`xml        <dependency>
             <groupId>org.thymeleaf.extras</groupId>
             <artifactId>thymeleaf-extras-springsecurity5</artifactId>
         </dependency>`
