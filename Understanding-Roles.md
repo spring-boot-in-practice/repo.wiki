@@ -15,6 +15,11 @@ We are using Thymeleaf to manage the UI. Thymeleaf provides additional dependenc
 </dependency>
 ```
 ## index page changes
+
+On the index page we've included the following changes:
+* Included the **sec **namespace in the page with **xmlns:sec="http://www.thymeleaf.org/thymeleaf-extras-springsecurity5"**
+* Added an additional menu option in the navigation bar named **/admin** and ensured that it is accessible by the logged-in user with role as admin with **sec:authorize="hasRole('ROLE_ADMIN')**"
+
 ```html
 <!DOCTYPE html>
 <html xmlns:th="http://www.thymeleaf.org" xmlns:sec="http://www.thymeleaf.org/thymeleaf-extras-springsecurity5">
