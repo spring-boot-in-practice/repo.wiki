@@ -2,7 +2,7 @@
 In this article, let us quickly see the concept and purpose of a role in a Spring Security application. In a Spring Security application, you use the notion of ROLE and GRANTED_AUTHORITIES to control what a logged-in user is authorized to view and perform in the application. You can think of a role or authority as the permission or right of a user.  
 
 # Application
-You'll use the CourseTracker application to implement roles. In the application, you'll use two users - user and admin. The user is created with the _USER _role and the admin is created with the _ADMIN _role. The admin is additionally allowed to view an admin page along with all other pages. The user is not authorized to access the admin page. You can find the complete application [here](https://github.com/spring-boot-in-practice/repo/tree/main/ch05/understanding-roles).
+You'll use the CourseTracker application to implement roles. In the application, you'll use two users - user and admin. The user _user_ is created with the **USER** role and the user _admin_ is created with the **ADMIN** role. The admin is additionally allowed to view an admin page along with all other pages. The user is not authorized to access the admin page. You can find the complete application [here](https://github.com/spring-boot-in-practice/repo/tree/main/ch05/understanding-roles).
 
 Following are the changes:
 
@@ -57,6 +57,9 @@ On the index page we've included the following changes:
             </li>
         </ul>
         <ul class="navbar-nav ml-auto">
+            <li class="nav-item active">
+                <a class="nav-link" href="#">Welcome <span sec:authentication="name"></span></a>
+            </li>
             <li class="nav-item">
                 <form th:action="@{/logout}" method="post">
                     <button class="btn btn-danger" type="submit">logout</button>
