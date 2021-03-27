@@ -1,5 +1,5 @@
 # Introduction
-The _git.proeprties_ file contains various information related to the GIT repository. The following is a sample _git.properties_ file:
+The ```git.properties``` file contains various information related to the GIT repository. The following is a sample ```git.properties``` file:
 ```java
 git.branch = main,
 git.build.host = DESKTOP-VBHX979,
@@ -32,29 +32,29 @@ You can generate a Spring Boot Maven project or a plain Maven project and add th
 
 ```xml
 <plugin>
-				<groupId>pl.project13.maven</groupId>
-				<artifactId>git-commit-id-plugin</artifactId>
-				<executions>
-					<execution>
-						<id>get-the-git-infos</id>
-						<goals>
-							<goal>revision</goal>
-						</goals>
-					</execution>
-				</executions>
-				<configuration>
-					<dotGitDirectory>${project.basedir}/.git</dotGitDirectory>
-					<prefix>git</prefix>
-					<verbose>false</verbose>
-					<generateGitPropertiesFile>true</generateGitPropertiesFile>
-					<generateGitPropertiesFilename>${project.build.outputDirectory}/git.properties</generateGitPropertiesFilename>
-					<format>json</format>
-					<gitDescribe>
-						<skip>false</skip>
-						<always>false</always>
-						<dirty>-dirty</dirty>
-					</gitDescribe>
-				</configuration>
-			</plugin>
+  <groupId>pl.project13.maven</groupId>
+  <artifactId>git-commit-id-plugin</artifactId>
+  <executions>
+    <execution>
+      <id>get-the-git-infos</id>
+      <goals>
+        <goal>revision</goal>
+      </goals>
+    </execution>
+  </executions>
+  <configuration>
+    <dotGitDirectory>${project.basedir}/.git</dotGitDirectory>
+    <prefix>git</prefix>
+    <verbose>false</verbose>
+    <generateGitPropertiesFile>true</generateGitPropertiesFile>
+    <generateGitPropertiesFilename>${project.build.outputDirectory}/git.properties</generateGitPropertiesFilename>
+    <format>json</format>
+    <gitDescribe>
+      <skip>false</skip>
+      <always>false</always>
+      <dirty>-dirty</dirty>
+    </gitDescribe>
+  </configuration>
+</plugin>
 ``` 
-if you run the ```java mvn install``` command, the _git-commit-id-plugin_ generates the git.properties file inside the target\classes folder.
+if you run the ```mvn install``` command, the ```git-commit-id-plugin``` generates the ```git.properties``` file inside the ```target\classes``` folder.
