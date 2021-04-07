@@ -97,7 +97,8 @@ We have informed Prometheus the following details:
 - Run the installer. Grafana stores its default configuration in the defaults.ini file. For instance, if you've installed Grafana at C:\Program Files, you can access this file at C:\Program Files\GrafanaLabs\grafana\conf folder
 - Access the http://localhost:3000 URL. By default, Grafana runs on HTTP port 3000
 - You need to login using the username _admin _and password as _admin_
-- You can now create your metric dashboard   
+- Post login, you need to create a data source. Browse to the Create a Datasource link in the home page and add Prometheus as the datasource and provide the Prometheus HTTP endpoint http://localhost:9090/ 
+- You can now create your metric dashboard. Add a panel and look for the metric you need to visualize   
 
 # Running as Docker Container
 This section discusses how to run Prometheus and Grafana as docker containers.
@@ -152,3 +153,6 @@ Run the following command (replace the PROMETHEUS_FILE_PATH):
 Run the following command:
 
 ```docker run -d -p 3000:3000 grafana/grafana```
+
+Open a browser, and access the http://localhost:3000. Post login, you need to create a data source. Browse to the Create a Datasource link in the home page and add Prometheus as the datasource and provide the Prometheus HTTP endpoint http://<IP_ADDRESS>:9090/. Note that localhost won't work as you are running as docker container. 
+- You can now create your metric dashboard. Add a panel and look for the metric you need to visualize   
