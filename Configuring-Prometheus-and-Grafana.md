@@ -91,3 +91,10 @@ We have informed Prometheus the following details:
 - The HTTP endpoint path: /actuator/prometheus
 - The scrape interval i.e. how often prometheus needs to pull data from /actuator/prometheus endpoint
 - Lastly, the application endpoint localhost:8080
+
+## Installing Grafana (Windows)
+- Download the Grafana installer from the https://grafana.com/grafana/download?pg=get&plcmt=selfmanaged-box1-cta1&platform=windows URL
+- Run the installer. Grafana stores its default configuration in the defaults.ini file. For instance, if you've installed Grafana at C:\Program Files, you can access this file at C:\Program Files\GrafanaLabs\grafana\conf folder
+- Access the http://localhost:3000 URL. By default, Grafana runs on HTTP port 3000
+- You need to login using the username _admin _and password as _admin_
+- You can now create your metric dashboard   
