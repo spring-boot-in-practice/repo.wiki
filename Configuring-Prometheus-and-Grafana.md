@@ -98,3 +98,49 @@ We have informed Prometheus the following details:
 - Access the http://localhost:3000 URL. By default, Grafana runs on HTTP port 3000
 - You need to login using the username _admin _and password as _admin_
 - You can now create your metric dashboard   
+
+# Running as Docker Container
+This section discusses how to run Prometheus and Grafana as docker containers.
+
+## Running Prometheus as Docker container
+
+In order to run the Prometheus as docker container, you can use the YML configuration file used previously with a small change. In the YML file, you specify the Spring Boot application target address as localhost:8080. However, while running as Docker container, it can't access the localhost:8080. instead, you need to specify the network/IP address. Following is the updated YML file to be used with Docker:
+
+```yml ~~ my global config
+global:
+  scrape_interval:     15s ~~ Set the scrape interval to every 15 seconds. Default is every 1 minute.
+  evaluation_interval: 15s ~~ Evaluate rules every 15 seconds. The default is every 1 minute.
+  ~~ scrape_timeout is set to the global default (10s).
+
+~~ Alertmanager configuration
+alerting:
+  alertmanagers:
+  - static_configs:
+    - targets:
+      ~~ - alertmanager:9093
+
+~~ Load rules once and periodically evaluate them according to the global 'evaluation_interval'.
+rule_files:
+  ~~ - "first_rules.yml"
+  ~~ - "second_rules.yml"
+
+~~ A scrape configuration containing exactly one endpoint to scrape:
+~~ Here it's Prometheus itself.
+scrape_configs:
+  ~~ The job name is added as a label `job=<job_name>` to any timeseries scraped from this config.
+  - job_name: 'prometheus'
+
+    ~~ metrics_path defaults to '/metrics'
+    ~~ scheme defaults to 'http'.
+
+    static_configs:
+    - targets: ['localhost:9090']
+  - job_name: 'spring-actuator'
+    metrics_path: '/actuator/prometheus'
+    scrape_interval: 5s
+    static_configs:
+    - targets: ['192.168.0.100:8080']
+```
+
+Run the following command (replace the PROMETHEUS_FILE_PATH):
+```docker run --name prometheus -d -p 9090:9090 -v <PROMETHEUS_FILE_PATH>:/etc/prometheus/prometheus.yml prom/prometheus```
