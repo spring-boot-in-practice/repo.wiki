@@ -7,7 +7,7 @@ This section discuss the standalone installation and configuration of Prometheus
 - You can download the latest version from the https://prometheus.io/download/ page
 - Once downloaded, extract the installer component
 - Browse inside the folder and you can find the components
-- Prometheus maintains its configuration (e.g., the HTTP port, default port is 9090) through _prometheus.yml_ configuration file. Following is the default configuration file:
+- Prometheus maintains its configuration (e.g., the HTTP port, default port is 9090) through _prometheus.yml_ configuration file. Following is the default configuration file ( I've replaced the hash(#) with tilde (~) symbol as hash(#) has a special meaning in Markdown, replace ~ with # in actual configuration all the examples) :
 ```yml ~~ my global config
 global:
   scrape_interval:     15s ~~ Set the scrape interval to every 15 seconds. Default is every 1 minute.
@@ -104,7 +104,7 @@ This section discusses how to run Prometheus and Grafana as docker containers.
 
 ## Running Prometheus as Docker container
 
-In order to run the Prometheus as docker container, you can use the YML configuration file used previously with a small change. In the YML file, you specify the Spring Boot application target address as localhost:8080. However, while running as Docker container, it can't access the localhost:8080. instead, you need to specify the network/IP address. Following is the updated YML file to be used with Docker:
+In order to run the Prometheus as docker container, you can use the YML configuration file used previously with a small change. In the YML file, you specify the Spring Boot application target address as localhost:8080. However, while running as Docker container, it can't access the localhost:8080. instead, you need to specify the network/IP address. Following is the updated sample YML file to be used with Docker (replace the IP_ADDRESS with the actual IP address value:
 
 ```yml ~~ my global config
 global:
@@ -139,8 +139,16 @@ scrape_configs:
     metrics_path: '/actuator/prometheus'
     scrape_interval: 5s
     static_configs:
-    - targets: ['192.168.0.100:8080']
+       - targets: ['<IP_ADDRESS>:8080']
+    ~~ - targets: ['192.168.0.100:8080']
 ```
 
 Run the following command (replace the PROMETHEUS_FILE_PATH):
+
 ```docker run --name prometheus -d -p 9090:9090 -v <PROMETHEUS_FILE_PATH>:/etc/prometheus/prometheus.yml prom/prometheus```
+
+## Running Grafana as Docker container
+
+Run the following command:
+
+```docker run -d -p 3000:3000 grafana/grafana```
