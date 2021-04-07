@@ -1,0 +1,93 @@
+You can configure Prometheus and Grafana in two ways - standalone installers or running as docker containers. Let us discuss how to install and configure these applications in the next section:
+
+# Standalone Installation
+This section discuss the standalone installation and configuration of Prometheus and Grafana. 
+
+## Installing Prometheus (Windows)
+- You can download the latest version from the https://prometheus.io/download/ page
+- Once downloaded, extract the installer component
+- Browse inside the folder and you can find the components
+- Prometheus maintains its configuration (e.g., the HTTP port, default port is 9090) through _prometheus.yml_ configuration file. Following is the default configuration file:
+```yml ~~ my global config
+global:
+  scrape_interval:     15s ~~ Set the scrape interval to every 15 seconds. Default is every 1 minute.
+  evaluation_interval: 15s ~~ Evaluate rules every 15 seconds. The default is every 1 minute.
+  ~~ scrape_timeout is set to the global default (10s).
+
+~~ Alertmanager configuration
+alerting:
+  alertmanagers:
+  - static_configs:
+    - targets:
+      ~~ - alertmanager:9093
+
+~~ Load rules once and periodically evaluate them according to the global 'evaluation_interval'.
+rule_files:
+  ~~ - "first_rules.yml"
+  ~~ - "second_rules.yml"
+
+~~ A scrape configuration containing exactly one endpoint to scrape:
+~~ Here it's Prometheus itself.
+scrape_configs:
+  ~~ The job name is added as a label `job=<job_name>` to any timeseries scraped from this config.
+  - job_name: 'prometheus'
+
+    ~~ metrics_path defaults to '/metrics'
+    ~~ scheme defaults to 'http'.
+
+    static_configs:
+    - targets: ['localhost:9090']
+
+```
+- Double click on the _prometheus_
+- Access the http://localhost:9090/ 
+
+## Configuring Prometheus (Windows)
+Now that prometheus is installed successfully, let us configure it to pull the metric from http://localhost:8080/actuator/prometheus endpoint. 
+```yml ~~ my global config
+global:
+  scrape_interval:     15s ~~ Set the scrape interval to every 15 seconds. Default is every 1 minute.
+  evaluation_interval: 15s ~~ Evaluate rules every 15 seconds. The default is every 1 minute.
+  ~~ scrape_timeout is set to the global default (10s).
+
+~~ Alertmanager configuration
+alerting:
+  alertmanagers:
+  - static_configs:
+    - targets:
+      ~~ - alertmanager:9093
+
+~~ Load rules once and periodically evaluate them according to the global 'evaluation_interval'.
+rule_files:
+  ~~ - "first_rules.yml"
+  ~~ - "second_rules.yml"
+
+~~ A scrape configuration containing exactly one endpoint to scrape:
+~~ Here it's Prometheus itself.
+scrape_configs:
+  ~~ The job name is added as a label `job=<job_name>` to any timeseries scraped from this config.
+  - job_name: 'prometheus'
+
+    ~~ metrics_path defaults to '/metrics'
+    ~~ scheme defaults to 'http'.
+
+    static_configs:
+    - targets: ['localhost:9090']
+  - job_name: 'spring-actuator'
+    metrics_path: '/actuator/prometheus'
+    scrape_interval: 5s
+    static_configs:
+    - targets: ['localhost:8080']
+```
+In addition to the default configuration, we've included the following section in the _scrape_configs_ section:
+```yml  - job_name: 'spring-actuator'
+    metrics_path: '/actuator/prometheus'
+    scrape_interval: 5s
+    static_configs:
+    - targets: ['localhost:8080']
+```
+We have informed Prometheus the following details:
+- The name of the Job. In this demonstration, it is spring-actuator
+- The HTTP endpoint path: /actuator/prometheus
+- The scrape interval i.e. how often prometheus needs to pull data from /actuator/prometheus endpoint
+- Lastly, the application endpoint localhost:8080
