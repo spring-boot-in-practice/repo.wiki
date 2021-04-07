@@ -1,1 +1,1 @@
-Spring Boot in Practice
+_Supplementary content for the Spring Boot in Practice book_
