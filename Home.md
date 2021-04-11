@@ -6,8 +6,6 @@ Table of Contents
 + [Chapter 04](#chapter-04)
 + [Chapter 05](#chapter-05)
 
-## Chapter 02
-
 ## Chapter 03
 + [Beginners Guide to MongoDB](https://github.com/spring-boot-in-practice/repo/wiki/Beginners-Guide-to-MongoDB)
 + [Beginners-Guide-to-Unit-Testing-with-Spring-Boot](https://github.com/spring-boot-in-practice/repo/wiki/Beginners-Guide-to-Unit-Testing-with-Spring-Boot)
