@@ -2,15 +2,23 @@ Welcome to the wiki page of the [Spring Boot in Practice](https://www.manning.co
 
 Table of Contents
 ==================
-+ [Chapter 02](#chapter-02)
 + [Chapter 03](#chapter-03)
 + [Chapter 04](#chapter-04)
++ [Chapter 05](#chapter-05)
 
 ## Chapter 02
 
 ## Chapter 03
++ [Beginners Guide to MongoDB](https://github.com/spring-boot-in-practice/repo/wiki/Beginners-Guide-to-MongoDB)
++ [Beginners-Guide-to-Unit-Testing-with-Spring-Boot](https://github.com/spring-boot-in-practice/repo/wiki/Beginners-Guide-to-Unit-Testing-with-Spring-Boot)
++ [Using-Composite-Key-with-JPA](https://github.com/spring-boot-in-practice/repo/wiki/Using-Composite-Key-with-JPA)
 
 ## Chapter 04
++ [How-to-generate-git.properties-file](https://github.com/spring-boot-in-practice/repo/wiki/How-to-generate-git.properties-file)
++ [Configuring-Prometheus-and-Grafana](https://github.com/spring-boot-in-practice/repo/wiki/Configuring-Prometheus-and-Grafana)
+
+## Chapter 05
++ [Understanding-Roles](https://github.com/spring-boot-in-practice/repo/wiki/Understanding-Roles)
 
 
 
