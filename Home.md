@@ -14,6 +14,7 @@ Table of Contents
 ## Chapter 04
 + [How-to-generate-git.properties-file](https://github.com/spring-boot-in-practice/repo/wiki/How-to-generate-git.properties-file)
 + [Configuring-Prometheus-and-Grafana](https://github.com/spring-boot-in-practice/repo/wiki/Configuring-Prometheus-and-Grafana)
++ [Sample-Prometheus-Metrics](https://github.com/spring-boot-in-practice/repo/wiki/Sample-Prometheus-Metrics)
 
 ## Chapter 05
 + [Understanding-Roles](https://github.com/spring-boot-in-practice/repo/wiki/Understanding-Roles)
