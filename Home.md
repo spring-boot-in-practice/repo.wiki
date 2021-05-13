@@ -20,7 +20,7 @@ Table of Contents
 + [Understanding-Roles](https://github.com/spring-boot-in-practice/repo/wiki/Understanding-Roles)
 
 ## Chapter 06
-+ [Generating a Self-Signed Certificate Using Keytool]()
++ [Generating a Self-Signed Certificate Using Keytool](https://github.com/spring-boot-in-practice/repo/wiki/Generating-a-Self-Signed-Certificate-Using-Keytool)
 + [Install and set up HashiCorp Vault]()
 
 
