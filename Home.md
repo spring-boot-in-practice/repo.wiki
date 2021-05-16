@@ -23,7 +23,7 @@ Table of Contents
 ## Chapter 06
 + [Generating a Self-Signed Certificate Using Keytool](https://github.com/spring-boot-in-practice/repo/wiki/Generating-a-Self-Signed-Certificate-Using-Keytool)
 + [Install and set up HashiCorp Vault](https://github.com/spring-boot-in-practice/repo/wiki/Install-and-set-up-HashiCorp-Vault)
-+ [Setting up for Google reCAPTCHA](https://github.com/spring-boot-in-practice/repo/wiki/Generating-a-Self-Signed-Certificate-Using-Keytool)
++ [Setting up for Google reCAPTCHA](https://github.com/spring-boot-in-practice/repo/wiki/Setting-up-for-Google-reCAPTCHA)
 
 
 
