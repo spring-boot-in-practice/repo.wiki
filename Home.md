@@ -5,6 +5,7 @@ Table of Contents
 + [Chapter 03](#chapter-03)
 + [Chapter 04](#chapter-04)
 + [Chapter 05](#chapter-05)
++ [Chapter 06](#chapter-06)
 
 ## Chapter 03
 + [Beginners Guide to MongoDB](https://github.com/spring-boot-in-practice/repo/wiki/Beginners-Guide-to-MongoDB)
@@ -22,6 +23,7 @@ Table of Contents
 ## Chapter 06
 + [Generating a Self-Signed Certificate Using Keytool](https://github.com/spring-boot-in-practice/repo/wiki/Generating-a-Self-Signed-Certificate-Using-Keytool)
 + [Install and set up HashiCorp Vault](https://github.com/spring-boot-in-practice/repo/wiki/Install-and-set-up-HashiCorp-Vault)
++ [Setting up for Google reCAPTCHA](https://github.com/spring-boot-in-practice/repo/wiki/Generating-a-Self-Signed-Certificate-Using-Keytool)
 
 
 
