@@ -11,7 +11,7 @@ In this section, we'll provide the steps to register your application with Googl
 4. Provide your application details:
 ![AppDetails](https://github.com/spring-boot-in-practice/repo/blob/main/ch06/wiki/GoogleOAuth2/03AppDetails.png)
 5. Create Credentials
-![CreateCredentials](https://github.com/spring-boot-in-practice/repo/blob/main/ch06/wiki/GoogleOAuth2/04CreateCredentials.png)
+
 6. Create OAuth Client ID
 ![OAuthClientID](https://github.com/spring-boot-in-practice/repo/blob/main/ch06/wiki/GoogleOAuth2/05OAuthClientID.png)
 7. Select Web Application
