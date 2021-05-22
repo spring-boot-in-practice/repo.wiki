@@ -24,7 +24,7 @@ Table of Contents
 + [Generating a Self-Signed Certificate Using Keytool](https://github.com/spring-boot-in-practice/repo/wiki/Generating-a-Self-Signed-Certificate-Using-Keytool)
 + [Install and set up HashiCorp Vault](https://github.com/spring-boot-in-practice/repo/wiki/Install-and-set-up-HashiCorp-Vault)
 + [Setting up for Google reCAPTCHA](https://github.com/spring-boot-in-practice/repo/wiki/Setting-up-for-Google-reCAPTCHA)
-+ [Registering-Your-Application-for-Google-OAuth2](https://github.com/spring-boot-in-practice/repo/wiki/Registering-Your-Application-for-Google-OAuth2)
++ [Registering your application for Google OAuth2](https://github.com/spring-boot-in-practice/repo/wiki/Registering-Your-Application-for-Google-OAuth2)
 
 
 
