@@ -1,7 +1,7 @@
 In this section, you'll learn how to generate a self-signed certificate using JDK's Keytool utility. You can run the following command to create the certificate:
 
 ```
-keytool -genkeypair -alias sbip -keyalg RSA -keysize 2048 -storetype PKCS12 -keystore keystore.p12 -validity 3650 -storepass p@ssw0rd
+keytool -genkeypair -alias sbip -keyalg RSA -keysize 2048 -storetype PKCS12 -keystore sbip.p12 -validity 3650 -storepass p@ssw0rd
 ```
 Following is a brief explanation of various parts of the above command:
 
