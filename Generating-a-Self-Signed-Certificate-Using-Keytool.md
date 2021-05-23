@@ -16,7 +16,7 @@ Following is a brief explanation of various parts of the above command:
  
 While you execute the above command, you'll find the following information:
 
-````
+```
 keytool -genkeypair -alias sbip -keyalg RSA -keysize 2048 -storetype PKCS12 -keystore keystore.p12 -validity 3650 -storepass p@ssw0rd
 What is your first and last name?
   [Unknown]:
@@ -37,4 +37,4 @@ Generating 2,048 bit RSA key pair and self-signed certificate (SHA256withRSA) wi
         for: CN=Unknown, OU=Unknown, O=Unknown, L=Unknown, ST=Unknown, C=Unknown
 ```
 
-At the end, we'll have a keystore containing a new SSL certificate. You can use this in your Spring Boot application.
+In the end, we'll have a Keystore containing a new SSL certificate. You can use this in your Spring Boot application.
