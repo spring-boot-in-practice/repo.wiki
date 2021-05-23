@@ -41,7 +41,7 @@ This will start the vault server and you'll see an output similar to this:
 2021-05-23T07:24:08.427+0530 [INFO]  proxy environment: http_proxy="" https_proxy="" no_proxy=""
 2021-05-23T07:24:08.428+0530 [WARN]  no `api_addr` value specified in config or in VAULT_API_ADDR; falling back to detection if possible, but this value should be manually set
 ```
-5. Open a new command prompt and set the following:
+5. Open a new command prompt and set the ```VAULT_ADDR``` environment variable with the ```http://localhost:8200``` URL:
 ```
 set VAULT_ADDR=http://localhost:8200
 ```
@@ -110,4 +110,5 @@ vault secrets enable -path=secret kv
 ```
 vault write secret/coursetracker keystore=p@ssw0rd
 ``` 
-In the above configuration, we have stored a key called keystore with a value called p@ssw0rd for the ```coursetracker``` application.
+In the above configuration, we have stored a key called ```keystore with``` a value called ```p@ssw0rd``` for the ```coursetracker``` application.
+
