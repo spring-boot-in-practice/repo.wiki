@@ -9,7 +9,7 @@ This article will demonstrate to set up and configure the Keycloak as the Author
 ``` 
 3. Next, browse to the \bin folder and click add-user script. Follow the prompts and add a management user with username root and password as password
 4. Open your browser and access HTTP://localhost:9999 and login with username root and password as password
-5. Click on Administration Console and you'll land to the Master realm settings. We can configure one or more realms in the Keycloak server. However, in our technique, we'll stick with the Master realm. On the same page, you'll find the [OpenID Endpoint Configuration](http://localhost:9999/auth/realms/master/.well-known/openid-configuration) link. Click the link.
+5. Click on Administration Console and you'll land to the Master realm settings. We can configure one or more realms in the Keycloak server. However, in our technique, we'll stick with the Master realm. On the same page, under the General tab, you'll find the [OpenID Endpoint Configuration](http://localhost:9999/auth/realms/master/.well-known/openid-configuration) link. Click the link.
 6. It shows the OpenID endpoint URLs:
 ```json
 "issuer": "http://localhost:9999/auth/realms/master",
@@ -21,3 +21,8 @@ This article will demonstrate to set up and configure the Keycloak as the Author
 "jwks_uri": "http://localhost:9999/auth/realms/master/protocol/openid-connect/certs",
 "check_session_iframe": "http://localhost:9999/auth/realms/master/protocol/openid-connect/login-status-iframe.html",
 ``` 
+We'll use the issuer and the token_endpoint in the technique.
+7. In the Keycloak admin console page left menu, click on the `Clients` menu option, and then click on Create button available at the right-hand corner. This lets you add a client. Add the client name as the `course-tracker`. Click Save
+8. In the Keycloak admin console page left menu, click on the `Client Scopes` menu option, then click on Create button available at the right-hand corner. Add a client scope course:read. Click Save. Similarly, create another client scope course:write using the same steps
+9. In the Keycloak admin console page left menu, click on the `Users` menu option, then click on `Add User` button available at the right-hand corner. Add the Username as `john` and switch on `Email Verified` to `On`. Click Save. Follow the same steps and create user `steve`
+10. In the Keycloak admin console page left menu, click on the `Clients` menu option, then click on `course-tracker` Client ID. Browse to the `Client Scopes` tab and ensure under `Default Client Scopes` option, the `Assigned Default Client Scopes` are set to `course:read` and `course:write` 
