@@ -26,5 +26,8 @@ Table of Contents
 + [Setting up for Google reCAPTCHA](https://github.com/spring-boot-in-practice/repo/wiki/Setting-up-for-Google-reCAPTCHA)
 + [Registering your application for Google OAuth2](https://github.com/spring-boot-in-practice/repo/wiki/Registering-Your-Application-for-Google-OAuth2)
 
+## Chapter 07
++ [Setting Up and Configuring Keycloak as the Authorization server](https://github.com/spring-boot-in-practice/repo/wiki/Configuring-and-Setting-up-Keycloak-as-the-Authorization-Server) 
+
 
 
