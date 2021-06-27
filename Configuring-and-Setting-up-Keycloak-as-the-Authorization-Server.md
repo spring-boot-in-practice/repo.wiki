@@ -27,3 +27,6 @@ We'll use the issuer and the token_endpoint in the technique.
 8. In the Keycloak admin console page left menu, click on the `Client Scopes` menu option, then click on Create button available at the right-hand corner. Add a client scope course:read. Click Save. Similarly, create another client scope course:write using the same steps
 9. In the Keycloak admin console page left menu, click on the `Users` menu option, then click on `Add User` button available at the right-hand corner. Add the Username as `john` and switch on `Email Verified` to `On`. Click Save. Follow the same steps and create user `steve`
 10. In the Keycloak admin console page left menu, click on the `Clients` menu option, then click on `course-tracker` Client ID. Browse to the `Client Scopes` tab and ensure under `Default Client Scopes` option, the `Assigned Default Client Scopes` are set to `course:read` and `course:write` 
+11. In the Keycloak admin console page left menu, click on the `Clients` menu option, then click on `course-tracker` Client ID. Browse to the `Mappers` tab and click create. Provide Name as `user_name`, Mapper Type as `User Attribute`, and Claim JSON Type as 'String'. Click save.
+
+That's all. We are done with the Keycloak server configuration. For any further queries, you can refer to this [YouTube Video](https://www.youtube.com/watch?v=Kubjsff24Ao&t=2920s).
