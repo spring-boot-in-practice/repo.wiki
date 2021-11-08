@@ -7,7 +7,7 @@ This article will demonstrate to set up and configure the Keycloak as the Author
         to
         <socket-binding name="http" port="${jboss.http.port:9999}"/>
 ``` 
-3. Next, start the server using the standalone script. Open your browser and access http://localhost:9999 URL
+3. Next, start the server using the standalone script available in the `\bin` directory. Open your browser and access http://localhost:9999 URL
 4. You'll be redirected to the http://localhost:9999/auth/ URL. Create a new user with username `root` and password as `password` under the Administration Console section. Click on the Administration Console and log in with username and password
 5. Post successful login, you'll land to the Master realm settings. We can configure one or more realms in the Keycloak server. However, in our technique, we'll stick with the Master realm. On the same page, under the General tab, you'll find the [OpenID Endpoint Configuration](http://localhost:9999/auth/realms/master/.well-known/openid-configuration) link. Click the link.
 6. It shows the OpenID endpoint URLs:
