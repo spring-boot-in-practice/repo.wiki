@@ -110,5 +110,5 @@ vault secrets enable -path=secret kv
 ```
 vault write secret/coursetracker keystore=p@ssw0rd
 ``` 
-In the above configuration, we have stored a key called ```keystore with``` a value called ```p@ssw0rd``` for the ```coursetracker``` application.
+In the above configuration, we have stored a key called ```keystore``` with a value called ```p@ssw0rd``` for the ```coursetracker``` application.
 
