@@ -70,7 +70,7 @@ reconstruct the master key, Vault will remain permanently sealed!
 It is possible to generate new unseal keys, provided you have a quorum of
 existing unseal keys shares. See "vault operator rekey" for more information.
 ```
-7. If you run the vault status command, you'll find the vault is sealed and requires at least three of the above keys to unseal it.
+7. If you run the `vault status` command, you'll find the vault is sealed and requires at least three of the above keys to unseal it.
 ```
 Key                Value
 ---                -----
