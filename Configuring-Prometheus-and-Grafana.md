@@ -14,7 +14,7 @@ This section discusses the standalone installation and configuration of Promethe
 >  * prometheus(.exe)
 >  * prometheus.yml
 >  * promtool(.exe)
-- Prometheus maintains its configuration (e.g., the HTTP port, default port is 9090) through _prometheus.yml_ configuration file. Following is the default configuration file ( I've replaced the hash(#) with tilde (~) symbol as hash(#) has a special meaning in Markdown, replace ~ with # in actual configuration all the examples) :
+- Prometheus maintains its configuration (e.g., the HTTP port, default port is 9090) through `prometheus.yml` configuration file. Following is the default configuration file ( I've replaced the hash(#) with tilde (~) symbol as hash(#) has a special meaning in Markdown, replace ~ with # in actual configuration all the examples) :
 ```yml ~~ my global config
 global:
   scrape_interval:     15s ~~ Set the scrape interval to every 15 seconds. Default is every 1 minute.
