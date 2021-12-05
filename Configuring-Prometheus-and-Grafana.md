@@ -46,7 +46,7 @@ scrape_configs:
     - targets: ['localhost:9090']
 
 ```
-- Double click on the _prometheus_
+- Run the the _prometheus_ (.exe or the shell script)
 - Access the http://localhost:9090/ 
 
 ## Configuring Prometheus (Windows)
