@@ -1,12 +1,19 @@
 You can configure Prometheus and Grafana in two ways - standalone installers or running as docker containers. Let us discuss how to install and configure these applications in the next section:
 
 # Standalone Installation
-This section discuss the standalone installation and configuration of Prometheus and Grafana. 
+This section discusses the standalone installation and configuration of Prometheus and Grafana. 
 
 ## Installing Prometheus (Windows)
 - You can download the latest version from the https://prometheus.io/download/ page
 - Once downloaded, extract the installer component
-- Browse inside the folder and you can find the components
+- Browse inside the folder and you can find the components:
+>  * console_libraries
+>  * consoles
+>  * LICENSE
+>  * NOTICE
+>  * prometheus(.exe)
+>  * prometheus.yml
+>  * promtool(.exe)
 - Prometheus maintains its configuration (e.g., the HTTP port, default port is 9090) through _prometheus.yml_ configuration file. Following is the default configuration file ( I've replaced the hash(#) with tilde (~) symbol as hash(#) has a special meaning in Markdown, replace ~ with # in actual configuration all the examples) :
 ```yml ~~ my global config
 global:
