@@ -40,7 +40,8 @@ GraalVM 21.3.0 Java 11 CE (Java Version 11.0.13+7-jvmci-21.3-b05)
 1. Download GraalVM installer from https://www.graalvm.org/downloads/
 2. For this demonstration, we'll use Java 11 based installer
 3. Once downloaded, extract the tar.gz file and set the root folder as the JAVA_HOME environment variable. Also set the $JAVA_HOME\bin
-e.g. ```
+e.g. 
+```
 export JAVA_HOME=/home/musibs/graalvm-ce-java11-21.3.0
 export PATH=$PATH:$JAVA_HOME/bin
 ```
