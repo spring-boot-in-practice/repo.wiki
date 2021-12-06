@@ -6,6 +6,7 @@ Table of Contents
 + [Chapter 04](#chapter-04)
 + [Chapter 05](#chapter-05)
 + [Chapter 06](#chapter-06)
++ [Chapter 10](#chapter-10)
 
 ## Chapter 03
 + [Beginners Guide to MongoDB](https://github.com/spring-boot-in-practice/repo/wiki/Beginners-Guide-to-MongoDB)
@@ -28,6 +29,9 @@ Table of Contents
 
 ## Chapter 07
 + [Setting Up and Configuring Keycloak as the Authorization server](https://github.com/spring-boot-in-practice/repo/wiki/Configuring-and-Setting-up-Keycloak-as-the-Authorization-Server) 
+
+## Chapter 10
++ [Setting Up GraalVM](https://github.com/spring-boot-in-practice/repo/wiki/Setting-Up-GraalVM)
 
 
 
