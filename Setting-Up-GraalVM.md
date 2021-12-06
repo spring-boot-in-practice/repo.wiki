@@ -42,8 +42,8 @@ GraalVM 21.3.0 Java 11 CE (Java Version 11.0.13+7-jvmci-21.3-b05)
 3. Once downloaded, extract the tar.gz file and set the root folder as the JAVA_HOME environment variable. Also set the $JAVA_HOME\bin
 e.g. 
 ```
-export JAVA_HOME=/home/musibs/graalvm-ce-java11-21.3.0
-export PATH=$PATH:$JAVA_HOME/bin
+> export JAVA_HOME=/home/musibs/graalvm-ce-java11-21.3.0
+> export PATH=$PATH:$JAVA_HOME/bin
 ```
 4. Open a terminal window and validate the Java version with the `java --version` command:
 e.g. 
@@ -55,7 +55,7 @@ OpenJDK 64-Bit Server VM GraalVM CE 21.3.0 (build 11.0.13+7-jvmci-21.3-b05, mixe
 ```
 5. Install native-image
 ```
-gu install native-image
+> gu install native-image
 Downloading: Release index file from oca.opensource.oracle.com
 Downloading: Component catalog from www.graalvm.org
 Processing Component: Native Image
